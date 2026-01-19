@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import { ConvexClientProvider } from "./ConvexClientProvider";
 import { ClerkProvider } from "@clerk/nextjs";
 import { dark } from "@clerk/themes";
+import { Toaster } from "@/components/ui/sonner";
 
 export const metadata = {
   title: "Plannr",
@@ -44,6 +45,7 @@ export default function RootLayout({ children }) {
                     Made with ❤️ by Deep Darji
                   </div>
                 </footer>
+                <Toaster richColors/>
               </main>
             </ConvexClientProvider>
           </ClerkProvider>
